@@ -1,6 +1,16 @@
 # TapInFlow User Handbook
 
 <p align="center">
+  <a href="./README.md"><img src="https://img.shields.io/badge/English-2563EB?style=for-the-badge" alt="English"></a>
+  <a href="./README_ZH.md"><img src="https://img.shields.io/badge/简体中文-E11D48?style=for-the-badge" alt="简体中文"></a>
+  <a href="./README_ES.md"><img src="https://img.shields.io/badge/Español-16A34A?style=for-the-badge" alt="Español"></a>
+  <a href="./README_FR.md"><img src="https://img.shields.io/badge/Français-9333EA?style=for-the-badge" alt="Français"></a>
+  <a href="./README_JA.md"><img src="https://img.shields.io/badge/日本語-F59E0B?style=for-the-badge" alt="日本語"></a>
+  <a href="./README_KO.md"><img src="https://img.shields.io/badge/한국어-0EA5E9?style=for-the-badge" alt="한국어"></a>
+  <a href="./README_DE.md"><img src="https://img.shields.io/badge/Deutsch-64748B?style=for-the-badge" alt="Deutsch"></a>
+</p>
+
+<p align="center">
   <img src="https://img.shields.io/badge/🤖-AI_Powered-8B5CF6?style=flat-square" alt="AI Powered">
   <img src="https://img.shields.io/badge/⚡-Real_Time-10B981?style=flat-square" alt="Real Time">
   <img src="https://img.shields.io/badge/📊-Live_Visualization-3B82F6?style=flat-square" alt="Live Visualization">
