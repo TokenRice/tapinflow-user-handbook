@@ -76,9 +76,9 @@ flowchart LR
 2. **Sign in** — Log in with Google or email/password (first-time users are registered automatically)
 3. **Name your session** — Give it a title and describe the topic you'd like AI to generate questions about
 4. **Import content (optional)** — Upload a presentation file, paste a URL, or provide reference text so results fit your material
-5. **Generate** — AI prepares a set of candidate questions across multiple formats in about 60 seconds
+5. **Generate** — AI prepares a set of candidate questions across multiple formats
 6. **Refine** — Freely edit, reorder, delete, or add questions — you're in full control
-7. **Go live** — Launch the session; the system generates a 6-character join code and QR code
+7. **Go live** — Launch the session; the system generates a join code and QR code
 8. **Share with the room** — Display the join code or QR on the big screen, or share the link directly
 
 ### Participant: Join a Session
@@ -93,7 +93,7 @@ flowchart LR
 ```
 
 1. **Open the site** — Visit [tapinflow.com](https://tapinflow.com) and click "Join with code"
-2. **Enter the join code** — Type the 6-character code shared by the host
+2. **Enter the join code** — Type the code shared by the host
 3. **Pick a nickname** — Optional; defaults to "Guest" if left blank
 4. **Start interacting** — Follow the on-screen prompts to respond to each question
 5. **No sign-up required** — Participants don't need an account to join
@@ -205,7 +205,7 @@ flowchart LR
 - Full AI analysis report with insights
 - PDF & Markdown export
 
-**Subscriptions** auto-renew at the end of each billing cycle and can be cancelled anytime. Payments are processed securely by Paddle.
+**Subscriptions** auto-renew at the end of each billing cycle and can be cancelled anytime.
 
 ---
 
